@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://faizanamirdesigns.framer.website/$1"
+    }
+  ]
+}
